@@ -1,0 +1,154 @@
+/* External CSS - Custom styles to meet assignment requirements */
+
+/* Color Customizations */
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #ffffff;
+}
+
+.w3-blue {
+  background-color: #2196f3 !important;
+  color: white !important;
+}
+
+/* Border Customizations */
+.w3-border {
+  border: 2px solid #ddd !important;
+  border-radius: 4px;
+}
+
+.w3-card {
+  box-shadow:
+    0 4px 10px 0 rgba(0, 0, 0, 0.2),
+    0 4px 20px 0 rgba(0, 0, 0, 0.19) !important;
+}
+
+/* Spacing Customizations */
+.w3-padding-64 {
+  padding-top: 64px !important;
+  padding-bottom: 64px !important;
+}
+
+.w3-margin-bottom {
+  margin-bottom: 24px !important;
+}
+
+/* Text Customizations */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.w3-wide {
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.w3-justify {
+  text-align: justify !important;
+  line-height: 1.8;
+}
+
+/* Table Customizations */
+.w3-table-all {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.w3-table-all thead th {
+  font-weight: bold;
+  text-align: left;
+  padding: 12px;
+}
+
+.w3-table-all tbody td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.w3-table-all tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Float - Image Styling */
+.w3-round {
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.w3-round:hover {
+  transform: scale(1.05);
+}
+
+/* Advanced CSS: Transitions and Animations */
+.w3-button {
+  transition: all 0.3s ease;
+}
+
+.w3-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.w3-hover-opacity:hover {
+  opacity: 0.7;
+  transition: opacity 0.3s;
+}
+
+/* Advanced CSS: Custom Animations */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.w3-content {
+  animation: slideIn 0.6s ease;
+}
+
+/* Form Styling Enhancements */
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #2196f3 !important;
+  box-shadow: 0 0 5px rgba(33, 150, 243, 0.5);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .w3-wide {
+    letter-spacing: 2px;
+  }
+
+  h1 {
+    font-size: 32px !important;
+  }
+
+  .w3-table-all {
+    font-size: 14px;
+  }
+}
+
+footer a {
+  color: inherit;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+footer a:hover i {
+  opacity: 0.6;
+}

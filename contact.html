@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Contact - Hau Him Tsang</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Lato"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <div class="w3-top">
+      <div class="w3-bar w3-black w3-card">
+        <a
+          class="w3-bar-item w3-button w3-padding-large w3-hide-medium w3-hide-large w3-right"
+          href="javascript:void(0)"
+          onclick="myFunction()"
+          title="Toggle Navigation Menu"
+        >
+          <i class="fa fa-bars"></i>
+        </a>
+
+        <!-- Dropdown menu -->
+        <div class="w3-dropdown-hover w3-hide-small">
+          <button class="w3-padding-large w3-button" title="Home">
+            <a href="index.html" style="color: white; text-decoration: none"
+              >HOME</a
+            >
+            <i class="fa fa-caret-down"></i>
+          </button>
+          <div class="w3-dropdown-content w3-bar-block w3-card-4">
+            <a href="index.html#education" class="w3-bar-item w3-button"
+              >Education</a
+            >
+            <a href="index.html#experience" class="w3-bar-item w3-button"
+              >Experience</a
+            >
+            <a href="index.html#interests" class="w3-bar-item w3-button"
+              >Interests</a
+            >
+          </div>
+        </div>
+
+        <a
+          href="projects.html"
+          class="w3-bar-item w3-button w3-padding-large w3-hide-small"
+          >PROJECTS</a
+        >
+        <a
+          href="contact.html"
+          class="w3-bar-item w3-button w3-padding-large w3-hide-small w3-blue"
+          >CONTACT</a
+        >
+      </div>
+    </div>
+
+    <!-- Navbar on small screens -->
+    <div
+      id="navDemo"
+      class="w3-bar-block w3-black w3-hide w3-hide-large w3-hide-medium w3-top"
+      style="margin-top: 46px"
+    >
+      <a
+        href="index.html"
+        class="w3-bar-item w3-button w3-padding-large"
+        onclick="myFunction()"
+        >HOME</a
+      >
+      <a
+        href="index.html#education"
+        class="w3-bar-item w3-button w3-padding-large"
+        onclick="myFunction()"
+        >- Education</a
+      >
+      <a
+        href="index.html#experience"
+        class="w3-bar-item w3-button w3-padding-large"
+        onclick="myFunction()"
+        >- Experience</a
+      >
+      <a
+        href="index.html#interests"
+        class="w3-bar-item w3-button w3-padding-large"
+        onclick="myFunction()"
+        >- Interests</a
+      >
+      <a
+        href="projects.html"
+        class="w3-bar-item w3-button w3-padding-large"
+        onclick="myFunction()"
+        >PROJECTS</a
+      >
+      <a
+        href="contact.html"
+        class="w3-bar-item w3-button w3-padding-large"
+        onclick="myFunction()"
+        >CONTACT</a
+      >
+    </div>
+
+    <!-- Page content -->
+    <div class="w3-content" style="max-width: 2000px; margin-top: 46px">
+      <!-- Contact Header -->
+      <div
+        class="w3-container w3-content w3-center w3-padding-64"
+        style="max-width: 800px"
+      >
+        <h1 class="w3-wide">GET IN TOUCH</h1>
+        <p class="w3-opacity"><i>I'd love to hear from you!</i></p>
+        <p>
+          Whether you're interested in collaboration, have internship
+          opportunities, or just want to connect, feel free to reach out.
+        </p>
+      </div>
+
+      <!-- Contact Information -->
+      <div
+        class="w3-container w3-content w3-padding-32"
+        style="max-width: 800px"
+      >
+        <div class="w3-row">
+          <div
+            class="w3-col m6 w3-large w3-margin-bottom"
+            style="padding: 16px"
+          >
+            <i class="fa fa-map-marker" style="width: 30px"></i> Hong Kong<br />
+            <i class="fa fa-envelope" style="width: 30px"></i> Email:
+            hauhimtsang@ln.hk<br />
+            <i class="fa fa-linkedin" style="width: 30px"></i> LinkedIn:
+            /in/hauHimTsang/JustKidding<br />
+            <i class="fa fa-github" style="width: 30px"></i> GitHub:
+            /iDontHaveIt<br />
+          </div>
+
+          <!-- Contact Form -->
+          <div class="w3-col m6" style="padding: 16px">
+            <form
+              id="contactForm"
+              onsubmit="return handleContactSubmit(event);"
+            >
+              <label><i class="fa fa-user"></i> Name</label>
+              <input
+                class="w3-input w3-border w3-margin-bottom"
+                type="text"
+                placeholder="Your Name"
+                name="name"
+                required
+              />
+
+              <label><i class="fa fa-envelope"></i> Email</label>
+              <input
+                class="w3-input w3-border w3-margin-bottom"
+                type="email"
+                placeholder="Your Email"
+                name="email"
+                required
+              />
+
+              <label><i class="fa fa-pencil"></i> Subject</label>
+              <input
+                class="w3-input w3-border w3-margin-bottom"
+                type="text"
+                placeholder="Subject"
+                name="subject"
+                required
+              />
+
+              <label><i class="fa fa-comment"></i> Message</label>
+              <textarea
+                class="w3-input w3-border"
+                rows="4"
+                placeholder="Your Message"
+                name="message"
+                required
+              ></textarea>
+
+              <button
+                class="w3-button w3-black w3-section w3-right"
+                type="submit"
+              >
+                <i class="fa fa-paper-plane"></i> SEND MESSAGE
+              </button>
+            </form>
+            <div
+              id="contactMessage"
+              class="w3-panel"
+              style="display: none"
+            ></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Newsletter Subscription -->
+      <div class="w3-black">
+        <div
+          class="w3-container w3-content w3-padding-64"
+          style="max-width: 800px"
+        >
+          <h2 class="w3-wide w3-center">SUBSCRIBE TO NEWSLETTER</h2>
+          <p class="w3-opacity w3-center">
+            <i>Just kidding. There is no any newletter</i>
+          </p>
+
+          <div class="w3-row w3-padding-32">
+            <div class="w3-col m8 offset-m2">
+              <form
+                id="subscribeForm"
+                onsubmit="return handleSubscribeSubmit(event);"
+              >
+                <div class="w3-row-padding" style="margin: 0 -8px 16px -8px">
+                  <div class="w3-half">
+                    <input
+                      class="w3-input w3-border"
+                      type="text"
+                      placeholder="Your Name"
+                      name="subName"
+                      required
+                    />
+                  </div>
+                  <div class="w3-half">
+                    <input
+                      class="w3-input w3-border"
+                      type="email"
+                      placeholder="Your Email"
+                      name="subEmail"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <label class="w3-text-white"
+                  ><i class="fa fa-heart"></i> Interested In:</label
+                >
+                <select
+                  class="w3-select w3-border w3-margin-bottom"
+                  name="interests"
+                  required
+                >
+                  <option value="" disabled selected>Choose your topic</option>
+                  <option value="economics">
+                    Back then, when I was runnin' out of your place
+                  </option>
+                  <option value="programming">
+                    I said, "I never wanna see your face"
+                  </option>
+                  <option value="music">
+                    I meant I couldn't wait to see it again
+                  </option>
+                  <option value="all">We were toxic till the end</option>
+                </select>
+
+                <button class="w3-button w3-blue w3-section" type="submit">
+                  <i class="fa fa-check"></i> Date Me Now
+                </button>
+              </form>
+              <div
+                id="subscribeMessage"
+                class="w3-panel"
+                style="display: none"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map Image -->
+      <img
+        src="Images file/Map.jpg"
+        class="w3-image w3-greyscale-min"
+        style="width: 100%; max-height: 800px; object-fit: cover"
+        alt="Hong Kong Map"
+      />
+    </div>
+
+    <!-- Footer -->
+    <footer
+      class="w3-container w3-padding-64 w3-center w3-opacity w3-light-grey w3-xlarge"
+    >
+      <a
+        href="https://www.instagram.com/hm.tsg?igsh=aDQ5MjluMzBnYTE%3D&utm_source=qr"
+        target="_blank"
+      >
+        <i class="fa fa-instagram w3-hover-opacity"></i>
+      </a>
+      <a
+        href="https://youtu.be/eA0lHNZ1KCA?si=XlpRhoChYemwOAaV"
+        target="_blank"
+      >
+        <i class="fa fa-youtube w3-hover-opacity"></i>
+      </a>
+      <a href="hmsntsg@gmai.com">
+        <i class="fa fa-envelope w3-hover-opacity"></i>
+      </a>
+      <p class="w3-medium">© 2026 Tsang Hau Him. Portfolio Website.</p>
+    </footer>
+
+    <script>
+      // Contact Form Handler
+      function handleContactSubmit(event) {
+        event.preventDefault();
+
+        const name = event.target.name.value;
+        const email = event.target.email.value;
+        const subject = event.target.subject.value;
+        const message = event.target.message.value;
+
+        const messageDiv = document.getElementById('contactMessage');
+        messageDiv.innerHTML = `
+    <div class="w3-panel w3-green w3-padding">
+      <h4>✓ Message Sent Successfully!</h4>
+      <p>Thank you, <strong>${name}</strong>! Your message about "${subject}" has been received.</p>
+      <p>I'll respond to <strong>${email}</strong> as soon as possible.</p>
+    </div>
+  `;
+        messageDiv.style.display = 'block';
+
+        event.target.reset();
+        return false;
+      }
+
+      // Subscribe Form Handler
+      function handleSubscribeSubmit(event) {
+        event.preventDefault();
+
+        const name = event.target.subName.value;
+        const email = event.target.subEmail.value;
+        const interests =
+          event.target.interests.options[event.target.interests.selectedIndex]
+            .text;
+
+        const messageDiv = document.getElementById('subscribeMessage');
+        messageDiv.innerHTML = `
+    <div class="w3-panel w3-green w3-padding">
+      <h4>✓ Successfully Subscribed!</h4>
+      <p>Welcome, <strong>${name}</strong>!</p>
+      <p>You're now subscribed to <strong>${interests}</strong> updates at <strong>${email}</strong>.</p>
+    </div>
+  `;
+        messageDiv.style.display = 'block';
+
+        event.target.reset();
+        return false;
+      }
+
+      // Toggle mobile menu
+      function myFunction() {
+        var x = document.getElementById('navDemo');
+        if (x.className.indexOf('w3-show') == -1) {
+          x.className += ' w3-show';
+        } else {
+          x.className = x.className.replace(' w3-show', '');
+        }
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Projects - Hau Him Tsang</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Lato"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <div class="w3-top">
+      <div class="w3-bar w3-black w3-card">
+        <a
+          class="w3-bar-item w3-button w3-padding-large w3-hide-medium w3-hide-large w3-right"
+          href="javascript:void(0)"
+          onclick="myFunction()"
+          title="Toggle Navigation Menu"
+        >
+          <i class="fa fa-bars"></i>
+        </a>
+
+        <!-- Dropdown menu -->
+        <div class="w3-dropdown-hover w3-hide-small">
+          <button class="w3-padding-large w3-button" title="Home">
+            <a href="index.html" style="color: white; text-decoration: none"
+              >HOME</a
+            >
+            <i class="fa fa-caret-down"></i>
+          </button>
+          <div class="w3-dropdown-content w3-bar-block w3-card-4">
+            <a href="index.html#education" class="w3-bar-item w3-button"
+              >Education</a
+            >
+            <a href="index.html#experience" class="w3-bar-item w3-button"
+              >Experience</a
+            >
+            <a href="index.html#interests" class="w3-bar-item w3-button"
+              >Interests</a
+            >
+          </div>
+        </div>
+
+        <a
+          href="projects.html"
+          class="w3-bar-item w3-button w3-padding-large w3-hide-small w3-blue"
+          >PROJECTS</a
+        >
+        <a
+          href="contact.html"
+          class="w3-bar-item w3-button w3-padding-large w3-hide-small"
+          >CONTACT</a
+        >
+      </div>
+    </div>
+
+    <!-- Navbar on small screens -->
+    <div
+      id="navDemo"
+      class="w3-bar-block w3-black w3-hide w3-hide-large w3-hide-medium w3-top"
+      style="margin-top: 46px"
+    >
+      <a
+        href="index.html"
+        class="w3-bar-item w3-button w3-padding-large"
+        onclick="myFunction()"
+        >HOME</a
+      >
+      <a
+        href="index.html#education"
+        class="w3-bar-item w3-button w3-padding-large"
+        onclick="myFunction()"
+        >- Education</a
+      >
+      <a
+        href="index.html#experience"
+        class="w3-bar-item w3-button w3-padding-large"
+        onclick="myFunction()"
+        >- Experience</a
+      >
+      <a
+        href="index.html#interests"
+        class="w3-bar-item w3-button w3-padding-large"
+        onclick="myFunction()"
+        >- Interests</a
+      >
+      <a
+        href="projects.html"
+        class="w3-bar-item w3-button w3-padding-large"
+        onclick="myFunction()"
+        >PROJECTS</a
+      >
+      <a
+        href="contact.html"
+        class="w3-bar-item w3-button w3-padding-large"
+        onclick="myFunction()"
+        >CONTACT</a
+      >
+    </div>
+
+    <!-- Page content -->
+    <div class="w3-content" style="max-width: 2000px; margin-top: 46px">
+      <!-- Header Image -->
+      <div class="w3-display-container w3-center">
+        <img
+          src="Images file/Project.jpg"
+          style="width: 100%; max-height: 400px; object-fit: cover"
+          alt="Projects"
+        />
+        <div
+          class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32"
+        >
+          <h1 style="font-size: 48px">MY PROJECTS</h1>
+        </div>
+      </div>
+
+      <!-- Projects Overview -->
+      <div
+        class="w3-container w3-content w3-padding-64"
+        style="max-width: 900px"
+      >
+        <h2 class="w3-wide">ACADEMIC & PERSONAL PROJECTS</h2>
+        <p class="w3-opacity"><i>Work I'm proud of</i></p>
+
+        <!-- Projects Table -->
+        <div class="w3-responsive">
+          <table class="w3-table-all w3-hoverable">
+            <thead>
+              <tr class="w3-blue">
+                <th>Project Name</th>
+                <th>Description</th>
+                <th>Skills</th>
+                <th>Year</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>Data Analysis</b></td>
+                <td>Analyzed economic trends using Python</td>
+                <td>Python, Excel</td>
+                <td>2025</td>
+              </tr>
+              <tr>
+                <td><b>Database</b></td>
+                <td>Database system for university sports events</td>
+                <td>SQL, Database Design</td>
+                <td>2025</td>
+              </tr>
+              <tr>
+                <td><b>Music Portfolio</b></td>
+                <td>Organized concerts and performance records</td>
+                <td>Event Planning, Leadership</td>
+                <td>2024-2026</td>
+              </tr>
+              <tr>
+                <td><b>Personal Website</b></td>
+                <td>Portfolio website with HTML, CSS, JavaScript</td>
+                <td>HTML, CSS, JavaScript</td>
+                <td>2026</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Featured Projects -->
+      <div class="w3-black">
+        <div
+          class="w3-container w3-content w3-padding-64"
+          style="max-width: 900px"
+        >
+          <h2 class="w3-wide w3-center">FEATURED PROJECTS</h2>
+
+          <div class="w3-row-padding w3-padding-32" style="margin: 0 -16px">
+            <div class="w3-half w3-margin-bottom">
+              <img
+                src="Images file/Economics Analysis.png"
+                alt="Economic Analysis"
+                style="width: 100%"
+                class="w3-hover-opacity"
+              />
+              <div class="w3-container w3-white">
+                <h3><b>Economic Data Analysis</b></h3>
+                <p>
+                  <b>Overview:</b> Analyzed key economic indicators for Hong
+                  Kong including GDP growth, unemployment rates, and inflation
+                  trends using Python.
+                </p>
+                <p>
+                  <b>Tools:</b> Python, Pandas, NumPy, Matplotlib, Jupyter
+                  Notebook
+                </p>
+                <p><b>Key Features:</b></p>
+                <ul style="text-align: left; margin-left: 20px">
+                  <li>Data collection from government sources</li>
+                  <li>Statistical analysis and hypothesis testing</li>
+                  <li>Interactive visualizations</li>
+                  <li>Comprehensive report generation</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="w3-half w3-margin-bottom">
+              <img
+                src="Images file/Event management.webp"
+                alt="Sports Database"
+                style="width: 100%"
+                class="w3-hover-opacity"
+              />
+              <div class="w3-container w3-white">
+                <h3><b>Sports Event Management</b></h3>
+                <p>
+                  <b>Overview:</b> Created a comprehensive database management
+                  system for organizing and tracking university sports events
+                  and participants.
+                </p>
+                <p><b>Tools:</b> SQL, Database Design, ERD Modeling</p>
+                <p><b>Key Features:</b></p>
+                <ul style="text-align: left; margin-left: 20px">
+                  <li>Event scheduling and tracking</li>
+                  <li>Participant registration system</li>
+                  <li>Results and statistics recording</li>
+                  <li>Reporting and analytics dashboard</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Details -->
+      <div
+        class="w3-container w3-content w3-padding-64"
+        style="max-width: 900px"
+      >
+        <h2 class="w3-wide">PROJECT DETAILS</h2>
+
+        <div class="w3-panel w3-leftbar w3-light-grey">
+          <h3>Economic Data Analysis - In Depth</h3>
+          <p>
+            This project was completed as part of my Data Science coursework.
+            The goal was to identify patterns and correlations in Hong Kong's
+            economic data over the past decade.
+          </p>
+          <p>
+            <b>Methodology:</b> I collected data from the Census and Statistics
+            Department, cleaned and preprocessed the datasets, performed
+            exploratory data analysis, and created visualizations to communicate
+            insights effectively.
+          </p>
+          <p>
+            <b>Outcomes:</b> Discovered strong correlations between housing
+            prices and GDP growth, identified seasonal employment patterns, and
+            presented findings in a 15-page analytical report.
+          </p>
+        </div>
+
+        <img
+          src="Images file/Data visualization.png"
+          alt="Data Visualization"
+          style="
+            width: 100%;
+            max-width: 700px;
+            margin: 20px auto;
+            display: block;
+            border-radius: 8px;
+          "
+        />
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer
+      class="w3-container w3-padding-64 w3-center w3-opacity w3-light-grey w3-xlarge"
+    >
+      <a
+        href="https://www.instagram.com/hm.tsg?igsh=aDQ5MjluMzBnYTE%3D&utm_source=qr"
+        target="_blank"
+      >
+        <i class="fa fa-instagram w3-hover-opacity"></i>
+      </a>
+      <a
+        href="https://youtu.be/eA0lHNZ1KCA?si=XlpRhoChYemwOAaV"
+        target="_blank"
+      >
+        <i class="fa fa-youtube w3-hover-opacity"></i>
+      </a>
+      <a href="hmsntsg@gmai.com">
+        <i class="fa fa-envelope w3-hover-opacity"></i>
+      </a>
+      <p class="w3-medium">© 2026 Tsang Hau Him. Portfolio Website.</p>
+    </footer>
+
+    <script>
+      function myFunction() {
+        var x = document.getElementById('navDemo');
+        if (x.className.indexOf('w3-show') == -1) {
+          x.className += ' w3-show';
+        } else {
+          x.className = x.className.replace(' w3-show', '');
+        }
+      }
+    </script>
+  </body>
+</html>
